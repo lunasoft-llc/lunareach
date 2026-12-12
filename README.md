@@ -6,10 +6,10 @@
 
 **Remote support for Windows: see and control another computer, move files and reach devices behind it, only with the permission of the person at that computer.**
 
-[![Latest release](https://img.shields.io/github/v/release/lunasoft-llc/lunareach?style=for-the-badge&label=release&color=3159C9)](https://github.com/lunasoft-llc/lunareach/releases/latest)
-[![Windows 10 | 11](https://img.shields.io/badge/Windows%2010%20%7C%2011-x64-555?style=for-the-badge)](https://github.com/lunasoft-llc/lunareach/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/lunasoft-llc/lunareach?include_prereleases&style=for-the-badge&label=release&color=3159C9)](https://github.com/lunasoft-llc/lunareach/releases)
+[![Windows 10 | 11](https://img.shields.io/badge/Windows%2010%20%7C%2011-x64-555?style=for-the-badge)](https://github.com/lunasoft-llc/lunareach/releases)
 
-[**Download**](https://github.com/lunasoft-llc/lunareach/releases/latest) · [Features](#features) · [Free and Pro](#free-and-pro) · [User guide](user-guide/en.md) · [Azərbaycan dilində](user-guide/az.md) · [LUNASOFT.AZ](https://lunasoft.az/en/products/lunareach)
+[**Download**](https://github.com/lunasoft-llc/lunareach/releases) · [Features](#features) · [Free and Pro](#free-and-pro) · [User guide](user-guide/en.md) · [Azərbaycan dilində](user-guide/az.md) · [LUNASOFT.AZ](https://lunasoft.az/en/products/lunareach)
 
 </div>
 
@@ -53,7 +53,7 @@ A license is per computer and is activated in Settings, General, License. Licens
 
 ## Install
 
-1. Download `LunaReach_Setup_vX.Y.Z.exe` from the [latest release](https://github.com/lunasoft-llc/lunareach/releases/latest) and run it. Choose the unattended access service only if you need to reach the computer when nobody is at it.
+1. Download `LunaReach_Setup_vX.Y.Z.exe` from [Releases](https://github.com/lunasoft-llc/lunareach/releases) and run it. Choose the unattended access service only if you need to reach the computer when nobody is at it.
 2. For one-time help, the person being helped can run `LunaReach.QuickSupport_vX.Y.Z.exe` without installing anything.
 
 Requirements: Windows 10 or 11, 64-bit, and an internet connection over HTTPS (port 443).
